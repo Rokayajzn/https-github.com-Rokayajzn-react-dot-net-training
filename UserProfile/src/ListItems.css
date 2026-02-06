@@ -1,0 +1,12 @@
+.repo-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 8px;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.repo-card:hover {
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 6px 15px rgba(103, 26, 26, 0.881);
+  background-color: rgba(38, 21, 3, 0.1); /* لون خفيف عند الـ hover */
+}
